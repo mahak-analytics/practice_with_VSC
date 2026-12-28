@@ -1,0 +1,1 @@
+print("Added to only check and update git folders")
