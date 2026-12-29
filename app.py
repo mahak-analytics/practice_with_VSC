@@ -1,0 +1,1 @@
+print ("hello, this is written inside VSC not git")
